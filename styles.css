@@ -190,3 +190,4 @@ p { margin: 0; }
   .painel { animation: none; }
   .btn, .card { transition: none; }
 }
+.rodape .credito { flex-basis: 100%; text-align: center; margin: 0; font-size: .8rem; } .rodape .credito a { color: inherit; text-decoration: underline; }
